@@ -1,6 +1,6 @@
 # Hi, I'm Jaime
 
-I build working tools out of engineering problems: software that checks its own results, simulations that measure uncertainty, and forecasting models tested against honest baselines.
+I build working tools out of engineering problems: software that checks its own results, and simulations that measure uncertainty.
 
 I'm an industrial engineer from Madrid, finishing an M.S. in Mechanical and Aerospace Engineering at Illinois Tech in Chicago (expected May 2027), in a dual degree with Universidad Politécnica de Madrid.
 
